@@ -13,7 +13,7 @@ permissions:
 
 # Parallel graph (wall-clock is ~max of the firmware jobs, not the sum):
 #   webui ──────┐
-#               ├─► firmware (s_4M / s_16M / s_16M_P / s3_16M_P) ─┐
+#               ├─► firmware (s_4M / s_16M / s_16M_P / s3_16M_P / s3_32M_P) ─┐
 #   modbus ─────┤                                                 ├─► sign ─┐
 #               │   recovery ─────────────────────────────────────┘         ├─► release
 #               └─► standalone ─────────────────────────────────────────────┘
@@ -154,7 +154,7 @@ jobs:
       fail-fast: true
       matrix:
         # Keep in sync with platformio.ini default_envs
-        env: [s_4M, s_16M, s_16M_P, s3_16M_P]
+        env: [s_4M, s_16M, s_16M_P, s3_16M_P, s3_32M_P]
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -263,7 +263,7 @@ jobs:
             ${{ runner.os }}-pnpm-
 
       - name: Build the recovery firmware for the 16MB boards
-        run: platformio run -e recovery_s_16M -e recovery_s_16M_P -e recovery_s3_16M_P
+        run: platformio run -e recovery_s_16M -e recovery_s_16M_P -e recovery_s3_16M_P -e recovery_s3_32M_P
 
       - name: Upload firmware
         uses: actions/upload-artifact@v7
