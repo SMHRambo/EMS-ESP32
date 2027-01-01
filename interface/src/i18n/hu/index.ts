@@ -1127,6 +1127,7 @@ const hu: Translation = {
   SYS_FLOW: 'Előremenő', 
   SYS_RETURN: 'Visszatérő', 
   SYS_HEADER: 'Hidr. váltó',
+  SYS_EXTERNAL_HEATING: 'Külső fűtés',
   SYS_PLANT_VIEW: 'Rendszerkép',
   SYS_PLANT_FULLSCREEN: 'Teljes képernyő',
   SYS_PLANT_SENSORS: 'Érzékelők elhelyezése',
@@ -1143,6 +1144,7 @@ const hu: Translation = {
   SYS_STAT_STARTS: 'Indítások',
   SYS_STAT_RUNTIME: 'Üzemidő',
   SYS_STAT_CYLBOTTOM: 'Tároló alul',
+  SYS_STAT_EXHAUST: 'Füstgáz',
   SYS_SETBACK: 'Csökkentett',
   SYS_CHARGING: 'Töltés',
   SYS_BUFFER_TANK: 'Puffertároló',
@@ -1225,7 +1227,13 @@ const hu: Translation = {
   MQTT_STATUS: 'MQTT {0}',
   CONNECTED_STATUS: 'Csatlakoztatva',
   DISCONNECTED_STATUS: 'Nincs kapcsolat',
-  MQTT_HEARTBEAT: 'Heartbeat'
+  MQTT_HEARTBEAT: 'Heartbeat',
+  GATEWAY_CERTIFICATE: 'Átjáró tanúsítványa',
+  GATEWAY_VERIFIED: 'Ellenőrzött BBQKees átjáró {0}',
+  GATEWAY_UNREGISTERED: 'BBQKees átjáró (még nincs regisztrálva)',
+  GATEWAY_UNVERIFIED: 'Nem ellenőrzött hardver',
+  GATEWAY_SELLER: 'Hardveres segítségért fordulj az eladóhoz.',
+  GATEWAY_CERTIFICATE_REFUSED: 'Ez a tanúsítvány nem érvényes ehhez az átjáróhoz'
 };
 
 export default hu;

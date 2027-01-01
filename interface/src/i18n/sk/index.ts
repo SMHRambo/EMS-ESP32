@@ -1119,6 +1119,7 @@ const sk: Translation = {
   SYS_FLOW: 'Prívod', 
   SYS_RETURN: 'Spiatočka', 
   SYS_HEADER: 'Hydr. vyrovnávač',
+  SYS_EXTERNAL_HEATING: 'Externé kúrenie',
   SYS_PLANT_VIEW: 'Schéma systému',
   SYS_PLANT_FULLSCREEN: 'Celá obrazovka',
   SYS_PLANT_SENSORS: 'Priradiť snímače',
@@ -1135,6 +1136,7 @@ const sk: Translation = {
   SYS_STAT_STARTS: 'Štarty',
   SYS_STAT_RUNTIME: 'Doba chodu',
   SYS_STAT_CYLBOTTOM: 'Zásobník dole',
+  SYS_STAT_EXHAUST: 'Spaliny',
   SYS_SETBACK: 'Útlm',
   SYS_CHARGING: 'Nabíja sa',
   SYS_BUFFER_TANK: 'Akumulačná nádrž',
@@ -1217,7 +1219,13 @@ const sk: Translation = {
   MQTT_STATUS: 'MQTT {0}',
   CONNECTED_STATUS: 'Pripojené',
   DISCONNECTED_STATUS: 'Odpojené',
-  MQTT_HEARTBEAT: 'Heartbeat'
+  MQTT_HEARTBEAT: 'Heartbeat',
+  GATEWAY_CERTIFICATE: 'Certifikát brány',
+  GATEWAY_VERIFIED: 'Overená brána BBQKees {0}',
+  GATEWAY_UNREGISTERED: 'Brána BBQKees (zatiaľ neregistrovaná)',
+  GATEWAY_UNVERIFIED: 'Neoverený hardvér',
+  GATEWAY_SELLER: 'S otázkami k hardvéru sa obráťte na svojho predajcu.',
+  GATEWAY_CERTIFICATE_REFUSED: 'Tento certifikát nie je platný pre túto bránu'
 };
 
 export default sk;

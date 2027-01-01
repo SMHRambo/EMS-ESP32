@@ -72,6 +72,10 @@ export interface SystemStatus {
   model: string;
   board: string; // from eFuse, if set (BBQKees board ID)
   board_profile?: string; // active settings board profile (e.g. E32V2_2, CUSTOM)
+  // missing when the firmware has no key to check gateway certificates with
+  gateway_status?: 'verified' | 'unregistered' | 'unverified';
+  gateway_model?: string; // from the certificate, empty if there is none
+  gateway_mac?: string; // factory MAC, the one a certificate is made for
   recovery_version?: string;
   recovery_official?: boolean; // only when a recovery app is installed
   has_partition: boolean;

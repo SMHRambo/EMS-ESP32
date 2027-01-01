@@ -1114,6 +1114,7 @@ const no: Translation = {
   SYS_FLOW: 'Fremløp', 
   SYS_RETURN: 'Retur', 
   SYS_HEADER: 'Blandepotte',
+  SYS_EXTERNAL_HEATING: 'Ekstern varme',
   SYS_PLANT_VIEW: 'Anleggsbilde',
   SYS_PLANT_FULLSCREEN: 'Fullskjerm',
   SYS_PLANT_SENSORS: 'Plasser sensorer',
@@ -1130,6 +1131,7 @@ const no: Translation = {
   SYS_STAT_STARTS: 'Starter',
   SYS_STAT_RUNTIME: 'Driftstid',
   SYS_STAT_CYLBOTTOM: 'Tank nede',
+  SYS_STAT_EXHAUST: 'Røykgass',
   SYS_SETBACK: 'Senket',
   SYS_CHARGING: 'Lader',
   SYS_BUFFER_TANK: 'Buffertank',
@@ -1212,7 +1214,13 @@ const no: Translation = {
   MQTT_STATUS: 'MQTT {0}',
   CONNECTED_STATUS: 'Tilkoblet',
   DISCONNECTED_STATUS: 'Frakoblet',
-  MQTT_HEARTBEAT: 'Heartbeat'
+  MQTT_HEARTBEAT: 'Heartbeat',
+  GATEWAY_CERTIFICATE: 'Gateway-sertifikat',
+  GATEWAY_VERIFIED: 'Verifisert BBQKees Gateway {0}',
+  GATEWAY_UNREGISTERED: 'BBQKees Gateway (ikke registrert ennå)',
+  GATEWAY_UNVERIFIED: 'Ikke verifisert maskinvare',
+  GATEWAY_SELLER: 'Kontakt selgeren for hjelp med maskinvaren.',
+  GATEWAY_CERTIFICATE_REFUSED: 'Sertifikatet er ikke gyldig for denne gatewayen'
 };
 
 export default no;

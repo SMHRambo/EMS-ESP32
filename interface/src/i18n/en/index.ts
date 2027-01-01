@@ -1106,6 +1106,7 @@ const en: BaseTranslation = {
   SYS_FLOW: 'Flow', 
   SYS_RETURN: 'Return', 
   SYS_HEADER: 'Low loss header',
+  SYS_EXTERNAL_HEATING: 'External Heating',
   SYS_PLANT_VIEW: 'Schematic',
   SYS_PLANT_FULLSCREEN: 'Full Screen',
   SYS_PLANT_SENSORS: 'Assign Sensors',
@@ -1122,6 +1123,7 @@ const en: BaseTranslation = {
   SYS_STAT_STARTS: 'Starts',
   SYS_STAT_RUNTIME: 'Runtime',
   SYS_STAT_CYLBOTTOM: 'Cylinder Bottom',
+  SYS_STAT_EXHAUST: 'Exhaust',
   SYS_SETBACK: 'Setback',
   SYS_CHARGING: 'Charging',
   SYS_BUFFER_TANK: 'Buffer Tank',
@@ -1205,7 +1207,13 @@ const en: BaseTranslation = {
   MQTT_STATUS: 'MQTT {0}',
   CONNECTED_STATUS: 'Connected',
   DISCONNECTED_STATUS: 'Disconnected',
-  MQTT_HEARTBEAT: 'Heartbeat'
+  MQTT_HEARTBEAT: 'Heartbeat',
+  GATEWAY_CERTIFICATE: 'Gateway Certificate',
+  GATEWAY_VERIFIED: 'Verified BBQKees Gateway {0}',
+  GATEWAY_UNREGISTERED: 'BBQKees Gateway (not yet registered)',
+  GATEWAY_UNVERIFIED: 'Unverified hardware',
+  GATEWAY_SELLER: 'For hardware support, contact your seller.',
+  GATEWAY_CERTIFICATE_REFUSED: 'This certificate is not valid for this gateway'
 };
 
 export default en;

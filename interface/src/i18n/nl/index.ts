@@ -1124,6 +1124,7 @@ const nl: Translation = {
   SYS_FLOW: 'Aanvoer', 
   SYS_RETURN: 'Retour', 
   SYS_HEADER: 'Open verdeler',
+  SYS_EXTERNAL_HEATING: 'Externe verwarming',
   SYS_PLANT_VIEW: 'Installatiebeeld',
   SYS_PLANT_FULLSCREEN: 'Volledig scherm',
   SYS_PLANT_SENSORS: 'Sensoren plaatsen',
@@ -1140,6 +1141,7 @@ const nl: Translation = {
   SYS_STAT_STARTS: 'Starts',
   SYS_STAT_RUNTIME: 'Looptijd',
   SYS_STAT_CYLBOTTOM: 'Boiler onder',
+  SYS_STAT_EXHAUST: 'Rookgas',
   SYS_SETBACK: 'Verlaagd',
   SYS_CHARGING: 'Laden',
   SYS_BUFFER_TANK: 'Buffervat',
@@ -1223,7 +1225,13 @@ const nl: Translation = {
   MQTT_STATUS: 'MQTT {0}',
   CONNECTED_STATUS: 'Verbonden',
   DISCONNECTED_STATUS: 'Geen verbinding',
-  MQTT_HEARTBEAT: 'Heartbeat'
+  MQTT_HEARTBEAT: 'Heartbeat',
+  GATEWAY_CERTIFICATE: 'Gatewaycertificaat',
+  GATEWAY_VERIFIED: 'Geverifieerde BBQKees Gateway {0}',
+  GATEWAY_UNREGISTERED: 'BBQKees Gateway (nog niet geregistreerd)',
+  GATEWAY_UNVERIFIED: 'Niet-geverifieerde hardware',
+  GATEWAY_SELLER: 'Neem voor hulp bij de hardware contact op met je verkoper.',
+  GATEWAY_CERTIFICATE_REFUSED: 'Dit certificaat is niet geldig voor deze gateway'
 };
 
 export default nl;

@@ -1063,6 +1063,7 @@ const zh: Translation = {
   SYS_FLOW: '供水', 
   SYS_RETURN: '回水', 
   SYS_HEADER: '水力分离器',
+  SYS_EXTERNAL_HEATING: '外部供暖',
   SYS_PLANT_VIEW: '系统示意图',
   SYS_PLANT_FULLSCREEN: '全屏',
   SYS_PLANT_SENSORS: '分配传感器',
@@ -1079,6 +1080,7 @@ const zh: Translation = {
   SYS_STAT_STARTS: '启动次数',
   SYS_STAT_RUNTIME: '运行时间',
   SYS_STAT_CYLBOTTOM: '水箱底部',
+  SYS_STAT_EXHAUST: '烟气',
   SYS_SETBACK: '降温',
   SYS_CHARGING: '加热中',
   SYS_BUFFER_TANK: '缓冲水箱',
@@ -1158,7 +1160,13 @@ const zh: Translation = {
   MQTT_STATUS: 'MQTT {0}',
   CONNECTED_STATUS: '已连接',
   DISCONNECTED_STATUS: '已断开',
-  MQTT_HEARTBEAT: '心跳检测'
+  MQTT_HEARTBEAT: '心跳检测',
+  GATEWAY_CERTIFICATE: '网关证书',
+  GATEWAY_VERIFIED: '已验证的 BBQKees 网关 {0}',
+  GATEWAY_UNREGISTERED: 'BBQKees 网关（尚未注册）',
+  GATEWAY_UNVERIFIED: '未验证的硬件',
+  GATEWAY_SELLER: '如需硬件支持，请联系您的卖家。',
+  GATEWAY_CERTIFICATE_REFUSED: '此证书对该网关无效'
 };
 
 export default zh;
